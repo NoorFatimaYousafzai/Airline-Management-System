@@ -1,0 +1,22 @@
+Sat May 13 11:22:22 2023
+
+NAME:                                 Noor Fatima
+CNIC:                                 1234567891012
+EMAIL ADDRESS:                        noorfatima@gmail.com
+PHONE NUMBER:                         01234567892
+ACCOUNT BALANCE:                      1.99997e+09
+PASSPORT:                             LOCAL
+STAMP OF VISA:                        1
+FLIGHT NUMBER:                        ISLN_L3
+NUMBER OF SEATS:                      1
+Sat May 13 12:55:38 2023
+
+NAME:                                 Noor Fatima
+CNIC:                                 1234567891012
+EMAIL ADDRESS:                        noorfatima@gmail.com
+PHONE NUMBER:                         01234567892
+ACCOUNT BALANCE:                      1.97e+06
+PASSPORT:                             LOCAL
+STAMP OF VISA:                        1
+FLIGHT NUMBER:                        ISLN_L3
+NUMBER OF SEATS:                      1
